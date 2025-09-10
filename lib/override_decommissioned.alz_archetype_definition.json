@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/archetype_override.json",
+  "name": "override_decommissioned",
+  "base_archetype": "decommissioned",
+  "policy_assignments_to_remove": [
+    "Enforce-ALZ-Decomm"
+  ],
+  "policy_definitions": [],
+  "policy_set_definitions": [],
+  "role_definitions": []
+}

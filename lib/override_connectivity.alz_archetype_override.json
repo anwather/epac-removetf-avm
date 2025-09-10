@@ -1,0 +1,12 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/archetype_override.json",
+    "name": "override_connectivity",
+    "base_archetype": "connectivity",
+    "policy_assignments": [],
+    "policy_assignments_to_remove": [
+        "Enable-DDoS-VNET"
+    ],
+    "policy_definitions": [],
+    "policy_set_definitions": [],
+    "role_definitions": []
+}

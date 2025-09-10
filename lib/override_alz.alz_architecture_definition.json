@@ -1,0 +1,96 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/architecture_definition.json",
+  "name": "override_alz",
+  "management_groups": [
+    {
+      "archetypes": [
+        "override_root"
+      ],
+      "display_name": "Azure Landing Zones",
+      "exists": false,
+      "id": "alz",
+      "parent_id": null
+    },
+    {
+      "archetypes": [
+        "override_platform"
+      ],
+      "display_name": "Platform",
+      "exists": false,
+      "id": "platform",
+      "parent_id": "alz"
+    },
+    {
+      "archetypes": [
+        "override_landing_zones"
+      ],
+      "display_name": "Landing zones",
+      "exists": false,
+      "id": "landingzones",
+      "parent_id": "alz"
+    },
+    {
+      "archetypes": [
+        "override_corp"
+      ],
+      "display_name": "Corp",
+      "exists": false,
+      "id": "corp",
+      "parent_id": "landingzones"
+    },
+    {
+      "archetypes": [
+        "override_online"
+      ],
+      "display_name": "Online",
+      "exists": false,
+      "id": "online",
+      "parent_id": "landingzones"
+    },
+    {
+      "archetypes": [
+        "override_sandbox"
+      ],
+      "display_name": "Sandbox",
+      "exists": false,
+      "id": "sandbox",
+      "parent_id": "alz"
+    },
+    {
+      "archetypes": [
+        "override_management"
+      ],
+      "display_name": "Management",
+      "exists": false,
+      "id": "management",
+      "parent_id": "platform"
+    },
+    {
+      "archetypes": [
+        "override_connectivity"
+      ],
+      "display_name": "Connectivity",
+      "exists": false,
+      "id": "connectivity",
+      "parent_id": "platform"
+    },
+    {
+      "archetypes": [
+        "override_identity"
+      ],
+      "display_name": "Identity",
+      "exists": false,
+      "id": "identity",
+      "parent_id": "platform"
+    },
+    {
+      "archetypes": [
+        "override_decommissioned"
+      ],
+      "display_name": "Decommissioned",
+      "exists": false,
+      "id": "decommissioned",
+      "parent_id": "alz"
+    }
+  ]
+}

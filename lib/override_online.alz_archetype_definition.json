@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/archetype_override.json",
+  "name": "override_online",
+  "base_archetype": "online",
+  "policy_assignments": [],
+  "policy_definitions": [],
+  "policy_set_definitions": [],
+  "role_definitions": []
+}
